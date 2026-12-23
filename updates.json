@@ -255,10 +255,10 @@
         "Improvement",
         "Visuals"
       ],
-      "title": "Between-set lighting",
-      "summary": "Wash lights and LED accents stay on between sets while the other show lights fade and lasers and strobes cut out.",
+      "title": "Smoother breaks between sets",
+      "summary": "After the first track plays, pausing or stopping fades the stage into a quieter look over two seconds. Starting again brings the full light show back.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:16:06.151Z",
+      "lastWorkedAt": "2026-12-23T23:33:25.316Z",
       "estimated": false
     }
   ]
