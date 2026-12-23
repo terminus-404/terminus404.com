@@ -230,6 +230,17 @@
     },
     {
       "tags": [
+        "Improvement",
+        "Accessibility"
+      ],
+      "title": "Longer control reach",
+      "summary": "Use venue controls from about 11.5 feet away. The entry, graphics and language panels at spawn retain their longer reach.",
+      "status": "In Progress",
+      "lastWorkedAt": "2026-12-23T23:16:52.070Z",
+      "estimated": false
+    },
+    {
+      "tags": [
         "New Feature",
         "Accessibility"
       ],
@@ -237,17 +248,6 @@
       "summary": "In development: Open your settings from anywhere.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T23:15:14.739Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Bug Fix",
-        "Improvement"
-      ],
-      "title": "Crew Only controls respond up close",
-      "summary": "Fix in progress: Crew Only controls respond up close.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:14:51.699Z",
       "estimated": false
     },
     {
