@@ -214,6 +214,17 @@
         "Improvement",
         "Visuals"
       ],
+      "title": "DJ deck flames move with the beat",
+      "summary": "CDJ flames rise and recede with audio.",
+      "status": "In Progress",
+      "lastWorkedAt": "2026-12-23T12:50:04.882Z",
+      "estimated": false
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Visuals"
+      ],
       "title": "Smoother breaks between sets",
       "summary": "After the first track plays, pausing or stopping fades the stage into a quieter look over two seconds. Starting again brings the full light show back.",
       "status": "In Progress",
