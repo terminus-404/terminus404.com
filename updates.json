@@ -241,13 +241,13 @@
     },
     {
       "tags": [
-        "New Feature",
+        "Bug Fix",
         "Accessibility"
       ],
-      "title": "Open your settings from anywhere",
-      "summary": "In development: Open your settings from anywhere.",
+      "title": "Personal menu shortcuts and entry reminders",
+      "summary": "The hold indicator now shows a solid 404. Find desktop, VR and mobile shortcuts on the effects page and choose your preferences again after respawning.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:15:14.739Z",
+      "lastWorkedAt": "2026-12-23T23:33:12.809Z",
       "estimated": false
     },
     {
