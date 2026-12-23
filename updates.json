@@ -247,7 +247,7 @@
       "title": "Crew Only controls respond up close",
       "summary": "Fix in progress: Crew Only controls respond up close.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T12:26:08.972Z",
+      "lastWorkedAt": "2026-12-23T23:14:51.699Z",
       "estimated": false
     },
     {
@@ -258,7 +258,7 @@
       "title": "Smoother breaks between sets",
       "summary": "In progress: Smoother breaks between sets.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T12:47:01.465Z",
+      "lastWorkedAt": "2026-12-23T23:14:51.699Z",
       "estimated": false
     }
   ]
