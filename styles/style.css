@@ -164,30 +164,44 @@ h1 {
   margin: 0.2em 0;
 }
 
+.venue-info {
+  display: flex;
+  align-items: center;
+  gap: 0.4em 2em;
+  flex-wrap: wrap;
+}
+
 .group-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
-  max-width: 100%;
-  color: #64ebfa;
-  font-size: clamp(0.875rem, 1.2vw, 1rem);
-  font-weight: 600;
-  text-decoration: none;
+  gap: 0.55em;
+  font: inherit;
+  color: inherit;
 }
 
-.group-link img {
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  object-fit: contain;
+.group-link::before {
+  content: "";
+  width: 2.6em;
+  height: 1.5em;
+  background-color: currentColor;
+  mask: url("../images/vrchat.svg?v=1") center / 100% auto no-repeat;
 }
 
-.group-link:hover span,
-.group-link:focus-visible span {
-  color: white;
+.group-link:hover,
+.group-link:focus-visible {
   text-decoration: underline;
-  text-decoration-color: #fa58cc;
   text-underline-offset: 0.3em;
+}
+
+footer > span {
+  flex-shrink: 0;
+}
+
+@media (max-width: 980px) {
+  .venue-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 h2 {
