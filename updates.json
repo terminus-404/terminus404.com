@@ -202,6 +202,17 @@
     {
       "tags": [
         "Improvement",
+        "Visuals"
+      ],
+      "title": "DJ deck flames move with the beat",
+      "summary": "CDJ flames rise and recede with audio.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-23T12:50:04.882Z",
+      "estimated": false
+    },
+    {
+      "tags": [
+        "Improvement",
         "Accessibility"
       ],
       "title": "Easier access to spawn controls",
@@ -230,17 +241,6 @@
       "summary": "The stage gate buttons now highlight only when you’re close enough to use them and facing the correct side of the barrier.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T12:26:08.972Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "DJ deck flames move with the beat",
-      "summary": "CDJ flames rise and recede with audio.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T12:50:04.882Z",
       "estimated": false
     },
     {
