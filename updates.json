@@ -231,12 +231,14 @@
     {
       "tags": [
         "Improvement",
-        "Accessibility"
+        "Accessibility",
+        "Bug Fix",
+        "Visuals"
       ],
-      "title": "Longer control reach",
-      "summary": "Use venue controls from about 11.5 feet away. The entry, graphics and language panels at spawn retain their longer reach.",
+      "title": "Green room controls within reach",
+      "summary": "Door and mirror controls only highlight when you’re close enough to use them. The door panels now match the lighting theme.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:16:52.070Z",
+      "lastWorkedAt": "2026-12-23T23:33:31.394Z",
       "estimated": false
     },
     {
