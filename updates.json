@@ -201,6 +201,17 @@
     },
     {
       "tags": [
+        "Improvement",
+        "Accessibility"
+      ],
+      "title": "Easier access to spawn controls",
+      "summary": "Use the entry, language and graphics panels from farther away at spawn. Other controls and seats keep their usual reach.",
+      "status": "In Progress",
+      "lastWorkedAt": "2026-12-23T22:55:51.459Z",
+      "estimated": false
+    },
+    {
+      "tags": [
         "New Feature",
         "Accessibility"
       ],
@@ -208,17 +219,6 @@
       "summary": "Stand still and hold the menu control for 3 seconds. The ring around 404 shows your progress. Moving cancels the hold or closes an open menu.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T12:52:56.120Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Accessibility"
-      ],
-      "title": "Consistent interaction distance",
-      "summary": "In progress: Consistent interaction distance.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T22:54:11.754Z",
       "estimated": false
     },
     {
