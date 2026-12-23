@@ -9,7 +9,7 @@ if(dialog){
   large.srcset=pic.srcset
   large.src=pic.src
   large.alt=pic.alt
-  $('#full').href=btn.dataset.photo+'-7680.webp'
+  $('#full').href=btn.dataset.photo+'-7680.webp?v=heavy2'
   if(!dialog.open)dialog.showModal()
  }
  photos.forEach((p,i)=>p.onclick=()=>openPhoto(i))
