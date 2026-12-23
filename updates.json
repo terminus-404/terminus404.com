@@ -238,7 +238,7 @@
         "Improvement"
       ],
       "title": "Crew Only controls respond up close",
-      "summary": "The stage gate buttons now highlight only when you’re close enough to use them and facing the correct side of the barrier.",
+      "summary": "Fix in progress: Crew Only controls respond up close.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T12:26:08.972Z",
       "estimated": false
