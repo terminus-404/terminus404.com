@@ -75,32 +75,28 @@ if (dialog) {
           "p",
           isUpcoming ? "No current work to show." : "No changes have been released yet.",
         );
-      const list = isUpcoming
-        ? rows // The feed and the poster share the same status and date order.
-        : rows.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
-
-      for (const type of isUpcoming ? ["Current work"] : Object.keys(colors)) {
-        const group = list.filter((ticket) => isUpcoming || primary(ticket) === type);
-        if (!group.length) continue;
-        if (!isUpcoming) add(target, "h2", type, colors[type]);
-        for (const ticket of group) {
-          const entry = add(target, "article", ""),
-            head = add(entry, "div", "");
-          if (isUpcoming) {
-            const status = ticket.status || "In Progress";
-            const badge = add(head, "strong", status);
-            badge.className = "status";
-            badge.dataset.status = status;
-          }
-          add(head, "h3", ticket.title);
-          if (isUpcoming && ticket.lastWorkedAt)
-            add(head, "small", "Last worked on " + date.format(new Date(ticket.lastWorkedAt)));
-          const tags = add(head, "div", "");
-          tags.className = "tags";
-          for (const t of ticket.tags || [])
-            if (isUpcoming || t !== type) add(tags, "span", t, colors[t]);
-          if (ticket.summary !== ticket.title) add(entry, "p", ticket.summary);
+      // The tracker ranks each feed once for the site and the VRChat poster.
+      let previousType;
+      for (const ticket of rows) {
+        const type = primary(ticket);
+        if (!isUpcoming && type !== previousType) add(target, "h2", type, colors[type]);
+        previousType = type;
+        const entry = add(target, "article", ""),
+          head = add(entry, "div", "");
+        if (isUpcoming) {
+          const status = ticket.status || "In Progress";
+          const badge = add(head, "strong", status);
+          badge.className = "status";
+          badge.dataset.status = status;
         }
+        add(head, "h3", ticket.title);
+        if (isUpcoming && ticket.lastWorkedAt)
+          add(head, "small", "Last worked on " + date.format(new Date(ticket.lastWorkedAt)));
+        const tags = add(head, "div", "");
+        tags.className = "tags";
+        for (const t of ticket.tags || [])
+          if (isUpcoming || t !== type) add(tags, "span", t, colors[t]);
+        if (ticket.summary !== ticket.title) add(entry, "p", ticket.summary);
       }
     })
     .catch(() => (target.textContent = "Updates are unavailable. Please try again later."));
