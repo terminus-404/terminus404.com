@@ -205,7 +205,13 @@ footer > span:last-child {
   color: inherit;
 }
 
-.group-link .vrc-mark {
+.nav-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+}
+
+.vrc-mark {
   flex: none;
   height: clamp(16px, 1.45em, 21px);
   aspect-ratio: 100 / 82;
