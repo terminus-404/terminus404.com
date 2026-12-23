@@ -354,6 +354,8 @@ small {
   }
 
   footer {
-    flex-wrap: wrap;
+    gap: 6px;
+    letter-spacing: 0;
+    font-size: clamp(0.55rem, 2.55vw, 0.78rem);
   }
 }
