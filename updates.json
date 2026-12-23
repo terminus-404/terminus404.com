@@ -255,10 +255,10 @@
         "Improvement",
         "Visuals"
       ],
-      "title": "Smoother breaks between sets",
-      "summary": "In progress: Smoother breaks between sets.",
+      "title": "Between-set lighting",
+      "summary": "Wash lights and LED accents stay on between sets while the other show lights fade and lasers and strobes cut out.",
       "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:14:51.699Z",
+      "lastWorkedAt": "2026-12-23T23:16:06.151Z",
       "estimated": false
     }
   ]
