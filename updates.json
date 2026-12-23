@@ -3,29 +3,31 @@
   "releases": [
     {
       "tags": [
+        "New Feature",
         "Visuals"
       ],
-      "title": "A cleaner stage front on PC",
-      "summary": "A black curtain now covers the exposed framework behind the front speakers.",
-      "publishedAt": "2026-12-22T23:38:45.278Z"
+      "title": "168 lighting themes to choose from",
+      "summary": "The lighting desk now has 28 pages of color themes, including an F1 Teams collection. All 133 original fixed palettes are still available.",
+      "publishedAt": "2026-12-22T23:47:19.379Z"
+    },
+    {
+      "tags": [
+        "Rework",
+        "Visuals"
+      ],
+      "title": "54 new ways to sweep the dance floor",
+      "summary": "Light and color travel side to side, front to back, or across both directions together. The 36 heavy patterns are unchanged.",
+      "publishedAt": "2026-12-22T23:41:30.208Z"
     },
     {
       "tags": [
         "Improvement",
-        "Visuals"
+        "Visuals",
+        "Audio"
       ],
-      "title": "A wider DJ booth display",
-      "summary": "The three screens now span the DJ table and meet neatly along their edges.",
-      "publishedAt": "2026-12-22T23:39:19.193Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Less glare on the DJ booth",
-      "summary": "The front of the DJ table catches less glare, and the metal frame has a more natural worn finish.",
-      "publishedAt": "2026-12-22T23:40:46.179Z"
+      "title": "Lights that pick out different parts of the music",
+      "summary": "Some lights above the speakers follow the upper mids, while overhead spots and lasers pick up the treble.",
+      "publishedAt": "2026-12-22T23:37:10.303Z"
     },
     {
       "tags": [
@@ -41,18 +43,18 @@
         "Rework",
         "Visuals"
       ],
-      "title": "54 new ways to sweep the dance floor",
-      "summary": "Light and color travel side to side, front to back, or across both directions together. The 36 heavy patterns are unchanged.",
-      "publishedAt": "2026-12-22T23:41:30.208Z"
+      "title": "Mirrored light sweeps across the stage",
+      "summary": "Updated 36 pairs of light patterns, including mirrored sweeps for the stage lights.",
+      "publishedAt": "2026-12-22T23:47:31.856Z"
     },
     {
       "tags": [
         "Improvement",
         "Visuals"
       ],
-      "title": "Color changes that stay in the mood",
-      "summary": "Automatic lighting favors the current color collection and moves to another when it runs out of fresh choices.",
-      "publishedAt": "2026-12-22T23:49:20.153Z"
+      "title": "A wider DJ booth display",
+      "summary": "The three screens now span the DJ table and meet neatly along their edges.",
+      "publishedAt": "2026-12-22T23:39:19.193Z"
     },
     {
       "tags": [
@@ -66,20 +68,11 @@
     {
       "tags": [
         "Improvement",
-        "Visuals",
-        "Audio"
-      ],
-      "title": "Lights that pick out different parts of the music",
-      "summary": "Some lights above the speakers follow the upper mids, while overhead spots and lasers pick up the treble.",
-      "publishedAt": "2026-12-22T23:37:10.303Z"
-    },
-    {
-      "tags": [
         "Visuals"
       ],
-      "title": "Privacy at the stage wings",
-      "summary": "Black curtains screen the waiting areas on both sides of the stage while keeping the entrances clear.",
-      "publishedAt": "2026-12-22T23:37:28.179Z"
+      "title": "Color changes that stay in the mood",
+      "summary": "Automatic lighting favors the current color collection and moves to another when it runs out of fresh choices.",
+      "publishedAt": "2026-12-22T23:49:20.153Z"
     },
     {
       "tags": [
@@ -101,6 +94,31 @@
     },
     {
       "tags": [
+        "Improvement",
+        "Visuals"
+      ],
+      "title": "Less glare on the DJ booth",
+      "summary": "The front of the DJ table catches less glare, and the metal frame has a more natural worn finish.",
+      "publishedAt": "2026-12-22T23:40:46.179Z"
+    },
+    {
+      "tags": [
+        "Visuals"
+      ],
+      "title": "A cleaner stage front on PC",
+      "summary": "A black curtain now covers the exposed framework behind the front speakers.",
+      "publishedAt": "2026-12-22T23:38:45.278Z"
+    },
+    {
+      "tags": [
+        "Visuals"
+      ],
+      "title": "Privacy at the stage wings",
+      "summary": "Black curtains screen the waiting areas on both sides of the stage while keeping the entrances clear.",
+      "publishedAt": "2026-12-22T23:37:28.179Z"
+    },
+    {
+      "tags": [
         "Visuals"
       ],
       "title": "Even spacing across the front speakers",
@@ -114,60 +132,9 @@
       "title": "Longer curtains beside the stage",
       "summary": "The curtains now wrap around both stage corners toward the stairs, giving performers more cover while they wait.",
       "publishedAt": "2026-12-22T23:48:57.984Z"
-    },
-    {
-      "tags": [
-        "Rework",
-        "Visuals"
-      ],
-      "title": "Mirrored light sweeps across the stage",
-      "summary": "Updated 36 pairs of light patterns, including mirrored sweeps for the stage lights.",
-      "publishedAt": "2026-12-22T23:47:31.856Z"
-    },
-    {
-      "tags": [
-        "New Feature",
-        "Visuals"
-      ],
-      "title": "168 lighting themes to choose from",
-      "summary": "The lighting desk now has 28 pages of color themes, including an F1 Teams collection. All 133 original fixed palettes are still available.",
-      "publishedAt": "2026-12-22T23:47:19.379Z"
     }
   ],
   "upcoming": [
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Consistent lighting at spawn",
-      "summary": "Spawn lights and menus keep the TERMINUS 404 colors. The center walkway is clear of arrows, with both cyan borders intact. Your personal menu fades into the stage theme when first opened outside.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-23T03:38:02.415Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "New Feature"
-      ],
-      "title": "World updates at spawn",
-      "summary": "See what changed in this release and what’s coming next on two live displays at spawn.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-23T02:43:57.068Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Audio",
-        "Visuals"
-      ],
-      "title": "Turn down the music without dimming the show",
-      "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:49:54.726Z",
-      "estimated": true
-    },
     {
       "tags": [
         "Bug Fix"
@@ -176,16 +143,6 @@
       "summary": "You can no longer walk through the speaker stacks beside the DJ booth. The stairs stay clear.",
       "status": "Completed",
       "lastWorkedAt": "2026-12-22T15:49:54.403Z",
-      "estimated": true
-    },
-    {
-      "tags": [
-        "Performance"
-      ],
-      "title": "Camera feeds switch off when you leave the stage",
-      "summary": "On PC, the lighting desk stops rendering your feeds when you step offstage. Your selected views return when you come back.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:45:43.185Z",
       "estimated": true
     },
     {
@@ -200,6 +157,50 @@
     },
     {
       "tags": [
+        "New Feature"
+      ],
+      "title": "World updates at spawn",
+      "summary": "See what changed in this release and what’s coming next on two live displays at spawn.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-23T02:43:57.068Z",
+      "estimated": false
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Improvement",
+        "Visuals",
+        "Audio"
+      ],
+      "title": "Turn down the music without dimming the show",
+      "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-22T15:49:54.726Z",
+      "estimated": true
+    },
+    {
+      "tags": [
+        "Performance"
+      ],
+      "title": "Camera feeds switch off when you leave the stage",
+      "summary": "On PC, the lighting desk stops rendering your feeds when you step offstage. Your selected views return when you come back.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-22T15:45:43.185Z",
+      "estimated": true
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Visuals"
+      ],
+      "title": "Consistent lighting at spawn",
+      "summary": "Spawn lights and menus keep the TERMINUS 404 colors. The center walkway is clear of arrows, with both cyan borders intact. Your personal menu fades into the stage theme when first opened outside.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-23T03:38:02.415Z",
+      "estimated": false
+    },
+    {
+      "tags": [
         "New Feature",
         "Accessibility"
       ],
@@ -207,6 +208,17 @@
       "summary": "Stand still and hold the menu control for 3 seconds. The ring around 404 shows your progress. Moving cancels the hold or closes an open menu.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T12:52:56.120Z",
+      "estimated": false
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Improvement"
+      ],
+      "title": "Crew Only controls respond up close",
+      "summary": "The stage gate buttons now highlight only when you’re close enough to use them and facing the correct side of the barrier.",
+      "status": "In Progress",
+      "lastWorkedAt": "2026-12-23T12:26:08.972Z",
       "estimated": false
     },
     {
@@ -229,17 +241,6 @@
       "summary": "After the first track plays, pausing or stopping fades the stage into a quieter look over two seconds. Starting again brings the full light show back.",
       "status": "In Progress",
       "lastWorkedAt": "2026-12-23T12:47:01.465Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Bug Fix",
-        "Improvement"
-      ],
-      "title": "Crew Only controls respond up close",
-      "summary": "The stage gate buttons now highlight only when you’re close enough to use them and facing the correct side of the barrier.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T12:26:08.972Z",
       "estimated": false
     }
   ]
