@@ -2,6 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      // GitHub Pages serves this file at both addresses.
+      if (location.pathname === "/coming-soon.html") {
+        location.replace("/coming-soon" + location.search + location.hash);
+      }
+    </script>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Current work · TERMINUS 404</title>
     <meta
