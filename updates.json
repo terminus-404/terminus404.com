@@ -185,7 +185,7 @@
       ],
       "title": "Lighting console monitor fixes",
       "summary": "The three camera screens now fit snugly into their housing and no longer block movement. You can still switch each feed on and off separately.",
-      "status": "In Progress",
+      "status": "Completed",
       "lastWorkedAt": "2026-12-28T21:30:43.576Z",
       "estimated": false
     }
