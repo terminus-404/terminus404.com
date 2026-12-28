@@ -45,7 +45,7 @@ if (dialog) {
     dateStyle: "medium",
   });
 
-  fetch("updates.json", { cache: "no-cache" })
+  fetch("/updates.json", { cache: "no-cache" })
     .then((r) => {
       if (!r.ok) throw Error();
       return r.json();
@@ -64,16 +64,31 @@ if (dialog) {
         Other: "#bcbdd6",
       };
 
-      const rows = data[key],
-        primary = (ticket) => Object.keys(colors).find((t) => ticket.tags?.includes(t)) || "Other";
+      const prefix = "/changelog/";
+      const selected = !isUpcoming && location.pathname.startsWith(prefix)
+        ? location.pathname.slice(prefix.length)
+        : "";
+      const versionPattern = /^v\d+\.\d+\.\d+$/;
+      const past = data.archive || {};
+      const versions = Object.keys(past)
+        .filter((v) => versionPattern.test(v))
+        .sort((a, b) => b.localeCompare(a, "en", { numeric: true }));
+      const rows = selected ? (versions.includes(selected) ? past[selected] : []) : data[key],
+        primary = (ticket) => ticket.tags?.find((tag) => Object.hasOwn(colors, tag)) || "Other";
       $("#count").textContent = "(" + rows.length + ")";
       if (!isUpcoming && data.version) $(".kicker").textContent = "Latest build " + data.version;
+      if (selected) {
+        const label = rows.length ? "Release " + selected : "Release unavailable";
+        $(".kicker").textContent = label;
+        document.title = label + " | TERMINUS 404";
+        if (rows.length) $('link[rel="canonical"]').href = location.origin + location.pathname;
+      }
       target.replaceChildren();
       if (!rows.length)
         add(
           target,
           "p",
-          isUpcoming ? "No current work to show." : "No changes have been released yet.",
+          isUpcoming ? "No current work to show." : selected ? "This release is unavailable." : "No changes have been released yet.",
         );
       // The tracker ranks each feed once for the site and the VRChat poster.
       let previousType;
@@ -97,6 +112,18 @@ if (dialog) {
         for (const t of ticket.tags || [])
           if (isUpcoming || t !== type) add(tags, "span", t, colors[t]);
         if (ticket.summary !== ticket.title) add(entry, "p", ticket.summary);
+      }
+
+      if (!isUpcoming && (selected || versions.length)) {
+        add(target, "h2", selected ? "Changelog" : "Past releases", colors["New Feature"]);
+        const links = add(target, "div", "");
+        links.setAttribute("role", "navigation");
+        links.setAttribute("aria-label", "Release navigation");
+        for (const version of selected ? ["Latest changelog"] : versions) {
+          const link = add(links, "a", version, colors["New Feature"]);
+          link.href = selected ? "/changelog" : prefix + version;
+          link.style.cssText = "display:inline-block;padding:12px 24px 12px 0;color:#64ebfa;text-decoration:underline;text-underline-offset:4px";
+        }
       }
     })
     .catch(() => (target.textContent = "Updates are unavailable. Please try again later."));
