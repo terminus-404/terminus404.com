@@ -1,222 +1,6 @@
 {
-  "version": "v0.0.9",
+  "version": "v0.1.0",
   "releases": [
-    {
-      "tags": [
-        "New Feature",
-        "Visuals"
-      ],
-      "title": "168 lighting themes to choose from",
-      "summary": "The lighting desk now has 28 pages of color themes, including an F1 Teams collection. All 133 original fixed palettes are still available.",
-      "publishedAt": "2026-12-22T23:47:19.379Z"
-    },
-    {
-      "tags": [
-        "Rework",
-        "Visuals"
-      ],
-      "title": "54 new ways to sweep the dance floor",
-      "summary": "Light and color travel side to side, front to back, or across both directions together. The 36 heavy patterns are unchanged.",
-      "publishedAt": "2026-12-22T23:41:30.208Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals",
-        "Audio"
-      ],
-      "title": "Lights that pick out different parts of the music",
-      "summary": "Some lights above the speakers follow the upper mids, while overhead spots and lasers pick up the treble.",
-      "publishedAt": "2026-12-22T23:37:10.303Z"
-    },
-    {
-      "tags": [
-        "Bug Fix",
-        "Visuals"
-      ],
-      "title": "More consistent overhead lighting",
-      "summary": "The six overhead light bars now match the effects on the bars above the front speakers.",
-      "publishedAt": "2026-12-22T23:40:58.414Z"
-    },
-    {
-      "tags": [
-        "Rework",
-        "Visuals"
-      ],
-      "title": "Mirrored light sweeps across the stage",
-      "summary": "Updated 36 pairs of light patterns, including mirrored sweeps for the stage lights.",
-      "publishedAt": "2026-12-22T23:47:31.856Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "A wider DJ booth display",
-      "summary": "The three screens now span the DJ table and meet neatly along their edges.",
-      "publishedAt": "2026-12-22T23:39:19.193Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Audio"
-      ],
-      "title": "Booth audio at a glance",
-      "summary": "DJs can see whether booth audio is on right beside the time on the booth clock.",
-      "publishedAt": "2026-12-22T23:36:51.582Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Color changes that stay in the mood",
-      "summary": "Automatic lighting favors the current color collection and moves to another when it runs out of fresh choices.",
-      "publishedAt": "2026-12-22T23:49:20.153Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Light markers for dancers",
-      "summary": "Three small lights mark the edge of each dance platform and change color with the show.",
-      "publishedAt": "2026-12-22T23:37:32.432Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Refreshed green rooms",
-      "summary": "New wall and ceiling lights brighten the backstage rooms. On PC, guests also have new seating and places to set down drinks.",
-      "publishedAt": "2026-12-22T23:38:40.363Z"
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Less glare on the DJ booth",
-      "summary": "The front of the DJ table catches less glare, and the metal frame has a more natural worn finish.",
-      "publishedAt": "2026-12-22T23:40:46.179Z"
-    },
-    {
-      "tags": [
-        "Visuals"
-      ],
-      "title": "A cleaner stage front on PC",
-      "summary": "A black curtain now covers the exposed framework behind the front speakers.",
-      "publishedAt": "2026-12-22T23:38:45.278Z"
-    },
-    {
-      "tags": [
-        "Visuals"
-      ],
-      "title": "Privacy at the stage wings",
-      "summary": "Black curtains screen the waiting areas on both sides of the stage while keeping the entrances clear.",
-      "publishedAt": "2026-12-22T23:37:28.179Z"
-    },
-    {
-      "tags": [
-        "Visuals"
-      ],
-      "title": "Even spacing across the front speakers",
-      "summary": "The front row of speakers now lines up evenly across the stage.",
-      "publishedAt": "2026-12-22T23:39:48.267Z"
-    },
-    {
-      "tags": [
-        "Visuals"
-      ],
-      "title": "Longer curtains beside the stage",
-      "summary": "The curtains now wrap around both stage corners toward the stairs, giving performers more cover while they wait.",
-      "publishedAt": "2026-12-22T23:48:57.984Z"
-    }
-  ],
-  "upcoming": [
-    {
-      "tags": [
-        "Bug Fix"
-      ],
-      "title": "A solid boundary around the booth speakers",
-      "summary": "You can no longer walk through the speaker stacks beside the DJ booth. The stairs stay clear.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:49:54.403Z",
-      "estimated": true
-    },
-    {
-      "tags": [
-        "Bug Fix"
-      ],
-      "title": "Solid screens behind the dancers",
-      "summary": "You can no longer walk through the circular screens or their frames from either side.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:45:05.150Z",
-      "estimated": true
-    },
-    {
-      "tags": [
-        "New Feature"
-      ],
-      "title": "World updates at spawn",
-      "summary": "See what changed in this release and what’s coming next on two live displays at spawn.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-23T02:43:57.068Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Bug Fix",
-        "Improvement",
-        "Visuals",
-        "Audio"
-      ],
-      "title": "Turn down the music without dimming the show",
-      "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:49:54.726Z",
-      "estimated": true
-    },
-    {
-      "tags": [
-        "Performance"
-      ],
-      "title": "Camera feeds switch off when you leave the stage",
-      "summary": "On PC, the lighting desk stops rendering your feeds when you step offstage. Your selected views return when you come back.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-22T15:45:43.185Z",
-      "estimated": true
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "Consistent lighting at spawn",
-      "summary": "Spawn lights and menus keep the TERMINUS 404 colors. The center walkway is clear of arrows, with both cyan borders intact. Your personal menu fades into the stage theme when first opened outside.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-23T03:38:02.415Z",
-      "estimated": false
-    },
-    {
-      "tags": [
-        "Improvement",
-        "Visuals"
-      ],
-      "title": "DJ deck flames move with the beat",
-      "summary": "CDJ flames rise and recede with audio.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-23T12:50:04.882Z",
-      "estimated": false
-    },
-    {
-      "title": "Relocate arrival signage and add VRChat group plaque",
-      "summary": "Updated: Relocate arrival signage and add VRChat group plaque.",
-      "status": "Completed",
-      "lastWorkedAt": null,
-      "estimated": false
-    },
     {
       "tags": [
         "Improvement",
@@ -224,9 +8,16 @@
       ],
       "title": "Easier access to spawn controls",
       "summary": "Use the entry, language and graphics panels from farther away at spawn. Other controls and seats keep their usual reach.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T22:55:51.459Z",
-      "estimated": false
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Accessibility"
+      ],
+      "title": "Faster personal menu",
+      "summary": "Stand still and hold your menu shortcut for two seconds to open the personal menu.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
     },
     {
       "tags": [
@@ -237,30 +28,165 @@
       ],
       "title": "Green room controls within reach",
       "summary": "Door and mirror controls only highlight when you’re close enough to use them. The door panels now match the lighting theme.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:33:31.394Z",
-      "estimated": false
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "New Feature",
+        "Visuals"
+      ],
+      "title": "LED patterns react to the big screen",
+      "summary": "Symmetric LED patterns stretch and bend with shapes on the main screen while keeping the lighting theme and music response.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "New Feature"
+      ],
+      "title": "World updates at spawn",
+      "summary": "See what changed in this release and what’s coming next on two live displays at spawn.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "New Feature",
+        "Visuals"
+      ],
+      "title": "500 LED panel animations",
+      "summary": "EVEN MORE LED Panel Animations.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Performance"
+      ],
+      "title": "Camera feeds switch off when you leave the stage",
+      "summary": "On PC, the lighting desk stops rendering your feeds when you step offstage. Your selected views return when you come back.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix"
+      ],
+      "title": "A solid boundary around the booth speakers",
+      "summary": "You can no longer walk through the speaker stacks beside the DJ booth. The stairs stay clear.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix"
+      ],
+      "title": "Solid screens behind the dancers",
+      "summary": "You can no longer walk through the circular screens or their frames from either side.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
     },
     {
       "tags": [
         "Bug Fix",
-        "Accessibility"
+        "Visuals"
       ],
-      "title": "Personal menu shortcuts and entry reminders",
-      "summary": "The hold indicator now shows a solid 404. Find desktop, VR and mobile shortcuts on the effects page and choose your preferences again after respawning.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:33:12.809Z",
-      "estimated": false
+      "title": "Consistent personal menu colors",
+      "summary": "The menu and its loading ring stay in TERMINUS 404 colors at spawn and fade into the venue theme when you leave.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Improvement"
+      ],
+      "title": "Keep lighting collections locked while choosing presets",
+      "summary": "Pick a different theme or motion in a locked collection without switching off Auto. Theme and motion locks work independently, even across pages of the same collection.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Improvement",
+        "Visuals",
+        "Audio"
+      ],
+      "title": "Turn down the music without dimming the show",
+      "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Audio"
+      ],
+      "title": "Booth audio display",
+      "summary": "The clock keeps showing your booth audio selection when you walk offstage.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix",
+        "Visuals"
+      ],
+      "title": "CO₂ clouds fade out naturally",
+      "summary": "When the jets switch off, the last clouds drift away instead of disappearing all at once.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Bug Fix"
+      ],
+      "title": "Restored news screens",
+      "summary": "The arrival screens now load release notes and upcoming changes from their new address.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
     },
     {
       "tags": [
         "Improvement",
         "Visuals"
       ],
-      "title": "Smoother breaks between sets",
-      "summary": "After the first track plays, pausing or stopping fades the stage into a quieter look over two seconds. Starting again brings the full light show back.",
-      "status": "In Progress",
-      "lastWorkedAt": "2026-12-23T23:33:25.316Z",
+      "title": "Consistent lighting at spawn",
+      "summary": "Spawn lights and menus keep the TERMINUS 404 colors. The center walkway is clear of arrows, with both cyan borders intact. Your personal menu fades into the stage theme when first opened outside.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Visuals"
+      ],
+      "title": "DJ deck flames move with the beat",
+      "summary": "CDJ flames rise and recede with audio.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Visuals"
+      ],
+      "title": "More natural passing on the bridge",
+      "summary": "Faster drivers now pull out, pass slower traffic, and merge back when there’s room. Different cruising speeds make traffic in both directions feel less uniform.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "tags": [
+        "Improvement",
+        "Visuals"
+      ],
+      "title": "Smoother performer color transitions",
+      "summary": "DJ and dancer palettes highlight outfit accents. New colors blend smoothly across the lighting console, even when another sample arrives during a fade.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    },
+    {
+      "title": "Relocate arrival signage and add VRChat group plaque",
+      "summary": "Updated: Relocate arrival signage and add VRChat group plaque.",
+      "publishedAt": "2026-12-28T20:56:18.456Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "tags": [
+        "Bug Fix",
+        "Visuals"
+      ],
+      "title": "Lighting console monitor fixes",
+      "summary": "The three camera screens now fit snugly into their housing and no longer block movement. You can still switch each feed on and off separately.",
+      "status": "Completed",
+      "lastWorkedAt": "2026-12-28T21:19:25.348Z",
       "estimated": false
     }
   ]
