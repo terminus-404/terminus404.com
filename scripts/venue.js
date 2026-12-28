@@ -121,7 +121,7 @@ if (dialog) {
         const links = add(target, "div", "");
         links.setAttribute("role", "navigation");
         links.setAttribute("aria-label", "Release navigation");
-        for (const version of selected ? ["Latest changelog"] : versions) {
+        for (const version of selected ? ["Latest changelog"] : versions.slice(0, 5)) {
           const link = add(links, "a", version, colors["New Feature"]);
           link.href = selected ? "/changelog" : prefix + version;
           link.style.cssText = "display:inline-block;padding:12px 24px 12px 0;color:#64ebfa;text-decoration:underline;text-underline-offset:4px";
