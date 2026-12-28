@@ -129,6 +129,15 @@
     },
     {
       "tags": [
+        "Bug Fix",
+        "Visuals"
+      ],
+      "title": "Lighting console monitor fixes",
+      "summary": "The three camera screens now fit snugly into their housing and no longer block movement. You can still switch each feed on and off separately.",
+      "publishedAt": "2026-12-28T23:10:07.329Z"
+    },
+    {
+      "tags": [
         "Bug Fix"
       ],
       "title": "Restored news screens",
@@ -177,17 +186,5 @@
       "publishedAt": "2026-12-28T20:56:18.456Z"
     }
   ],
-  "upcoming": [
-    {
-      "tags": [
-        "Bug Fix",
-        "Visuals"
-      ],
-      "title": "Lighting console monitor fixes",
-      "summary": "The three camera screens now fit snugly into their housing and no longer block movement. You can still switch each feed on and off separately.",
-      "status": "Completed",
-      "lastWorkedAt": "2026-12-28T21:30:43.576Z",
-      "estimated": false
-    }
-  ]
+  "upcoming": []
 }
