@@ -144,7 +144,8 @@
       ],
       "title": "Easier access to spawn controls",
       "summary": "Use the entry, language and graphics panels from farther away at spawn. Other controls and seats keep their usual reach.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -153,7 +154,8 @@
       ],
       "title": "Faster personal menu",
       "summary": "Stand still and hold your menu shortcut for two seconds to open the personal menu.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -164,7 +166,8 @@
       ],
       "title": "Green room controls within reach",
       "summary": "Door and mirror controls only highlight when you’re close enough to use them. The door panels now match the lighting theme.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -173,7 +176,8 @@
       ],
       "title": "LED patterns react to the big screen",
       "summary": "Symmetric LED patterns stretch and bend with shapes on the main screen while keeping the lighting theme and music response.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -181,7 +185,8 @@
       ],
       "title": "World updates at spawn",
       "summary": "See what changed in this release and what’s coming next on two live displays at spawn.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -190,7 +195,8 @@
       ],
       "title": "500 LED panel animations",
       "summary": "EVEN MORE LED Panel Animations.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -198,7 +204,8 @@
       ],
       "title": "Camera feeds switch off when you leave the stage",
       "summary": "On PC, the lighting desk stops rendering your feeds when you step offstage. Your selected views return when you come back.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -206,7 +213,8 @@
       ],
       "title": "A solid boundary around the booth speakers",
       "summary": "You can no longer walk through the speaker stacks beside the DJ booth. The stairs stay clear.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -214,7 +222,8 @@
       ],
       "title": "Solid screens behind the dancers",
       "summary": "You can no longer walk through the circular screens or their frames from either side.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -223,7 +232,8 @@
       ],
       "title": "Consistent personal menu colors",
       "summary": "The menu and its loading ring stay in TERMINUS 404 colors at spawn and fade into the venue theme when you leave.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -232,7 +242,8 @@
       ],
       "title": "Keep lighting collections locked while choosing presets",
       "summary": "Pick a different theme or motion in a locked collection without switching off Auto. Theme and motion locks work independently, even across pages of the same collection.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -243,7 +254,8 @@
       ],
       "title": "Turn down the music without dimming the show",
       "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -252,7 +264,8 @@
       ],
       "title": "Booth audio display",
       "summary": "The clock keeps showing your booth audio selection when you walk offstage.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -261,7 +274,8 @@
       ],
       "title": "CO₂ clouds fade out naturally",
       "summary": "When the jets switch off, the last clouds drift away instead of disappearing all at once.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -270,7 +284,8 @@
       ],
       "title": "Lighting console monitor fixes",
       "summary": "The three camera screens now fit snugly into their housing and no longer block movement. You can still switch each feed on and off separately.",
-      "publishedAt": "2026-12-28T23:10:07.329Z"
+      "publishedAt": "2026-12-28T23:10:07.329Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -278,7 +293,8 @@
       ],
       "title": "Restored news screens",
       "summary": "The arrival screens now load release notes and upcoming changes from their new address.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -287,7 +303,8 @@
       ],
       "title": "Consistent lighting at spawn",
       "summary": "Spawn lights and menus keep the TERMINUS 404 colors. The center walkway is clear of arrows, with both cyan borders intact. Your personal menu fades into the stage theme when first opened outside.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -296,7 +313,8 @@
       ],
       "title": "DJ deck flames move with the beat",
       "summary": "CDJ flames rise and recede with audio.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -305,7 +323,8 @@
       ],
       "title": "More natural passing on the bridge",
       "summary": "Faster drivers now pull out, pass slower traffic, and merge back when there’s room. Different cruising speeds make traffic in both directions feel less uniform.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "tags": [
@@ -314,12 +333,14 @@
       ],
       "title": "Smoother performer color transitions",
       "summary": "DJ and dancer palettes highlight outfit accents. New colors blend smoothly across the lighting console, even when another sample arrives during a fade.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     },
     {
       "title": "Relocate arrival signage and add VRChat group plaque",
       "summary": "Updated: Relocate arrival signage and add VRChat group plaque.",
-      "publishedAt": "2026-12-28T20:56:18.456Z"
+      "publishedAt": "2026-12-28T20:56:18.456Z",
+      "introducedIn": "v0.1.0"
     }
   ],
   "upcoming": []
