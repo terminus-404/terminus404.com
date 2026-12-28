@@ -73,7 +73,12 @@ if (dialog) {
       const versions = Object.keys(past)
         .filter((v) => versionPattern.test(v))
         .sort((a, b) => b.localeCompare(a, "en", { numeric: true }));
-      const rows = selected ? (versions.includes(selected) ? past[selected] : []) : data[key],
+      const releaseRows = (version) => {
+        if (version === data.version)
+          return data.releases.filter((ticket) => ticket.introducedIn === version);
+        return versions.includes(version) ? past[version] : [];
+      };
+      const rows = selected ? releaseRows(selected) : data[key],
         primary = (ticket) => ticket.tags?.find((tag) => Object.hasOwn(colors, tag)) || "Other";
       $("#count").textContent = "(" + rows.length + ")";
       if (!isUpcoming && data.version) $(".kicker").textContent = "Latest build " + data.version;
@@ -105,8 +110,13 @@ if (dialog) {
           badge.dataset.status = status;
         }
         add(head, "h3", ticket.title);
-        if (!isUpcoming && !selected && versionPattern.test(ticket.introducedIn))
-          add(head, "small", "Introduced in " + ticket.introducedIn);
+        if (!isUpcoming && !selected && versionPattern.test(ticket.introducedIn)) {
+          const note = add(head, "small", "Introduced in ");
+          const link = add(note, "a", ticket.introducedIn, colors["New Feature"]);
+          link.href = prefix + ticket.introducedIn;
+          link.style.textDecoration = "underline";
+          link.style.textUnderlineOffset = "3px";
+        }
         if (isUpcoming && ticket.lastWorkedAt)
           add(head, "small", "Last worked on " + date.format(new Date(ticket.lastWorkedAt)));
         const tags = add(head, "div", "");
