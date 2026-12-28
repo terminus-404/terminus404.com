@@ -105,6 +105,8 @@ if (dialog) {
           badge.dataset.status = status;
         }
         add(head, "h3", ticket.title);
+        if (!isUpcoming && !selected && versionPattern.test(ticket.introducedIn))
+          add(head, "small", "Introduced in " + ticket.introducedIn);
         if (isUpcoming && ticket.lastWorkedAt)
           add(head, "small", "Last worked on " + date.format(new Date(ticket.lastWorkedAt)));
         const tags = add(head, "div", "");
