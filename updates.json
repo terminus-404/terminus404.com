@@ -1,10 +1,146 @@
 {
   "version": "v0.1.0",
+  "archive": {
+    "v0.0.9": [
+      {
+        "tags": [
+          "New Feature",
+          "Visuals"
+        ],
+        "title": "168 lighting themes to choose from",
+        "summary": "The lighting desk now has 28 pages of color themes, including an F1 Teams collection. All 133 original fixed palettes are still available.",
+        "publishedAt": "2026-12-22T23:47:19.379Z"
+      },
+      {
+        "tags": [
+          "Bug Fix",
+          "Visuals"
+        ],
+        "title": "More consistent overhead lighting",
+        "summary": "The six overhead light bars now match the effects on the bars above the front speakers.",
+        "publishedAt": "2026-12-22T23:40:58.414Z"
+      },
+      {
+        "tags": [
+          "Rework",
+          "Visuals"
+        ],
+        "title": "54 new ways to sweep the dance floor",
+        "summary": "Light and color travel side to side, front to back, or across both directions together. The 36 heavy patterns are unchanged.",
+        "publishedAt": "2026-12-22T23:41:30.208Z"
+      },
+      {
+        "tags": [
+          "Rework",
+          "Visuals"
+        ],
+        "title": "Mirrored light sweeps across the stage",
+        "summary": "Updated 36 pairs of light patterns, including mirrored sweeps for the stage lights.",
+        "publishedAt": "2026-12-22T23:47:31.856Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Audio",
+          "Visuals"
+        ],
+        "title": "Lights that pick out different parts of the music",
+        "summary": "Some lights above the speakers follow the upper mids, while overhead spots and lasers pick up the treble.",
+        "publishedAt": "2026-12-22T23:37:10.303Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Visuals"
+        ],
+        "title": "A wider DJ booth display",
+        "summary": "The three screens now span the DJ table and meet neatly along their edges.",
+        "publishedAt": "2026-12-22T23:39:19.193Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Audio"
+        ],
+        "title": "Booth audio at a glance",
+        "summary": "DJs can see whether booth audio is on right beside the time on the booth clock.",
+        "publishedAt": "2026-12-22T23:36:51.582Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Visuals"
+        ],
+        "title": "Color changes that stay in the mood",
+        "summary": "Automatic lighting favors the current color collection and moves to another when it runs out of fresh choices.",
+        "publishedAt": "2026-12-22T23:49:20.153Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Visuals"
+        ],
+        "title": "Light markers for dancers",
+        "summary": "Three small lights mark the edge of each dance platform and change color with the show.",
+        "publishedAt": "2026-12-22T23:37:32.432Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Visuals"
+        ],
+        "title": "Refreshed green rooms",
+        "summary": "New wall and ceiling lights brighten the backstage rooms. On PC, guests also have new seating and places to set down drinks.",
+        "publishedAt": "2026-12-22T23:38:40.363Z"
+      },
+      {
+        "tags": [
+          "Improvement",
+          "Visuals"
+        ],
+        "title": "Less glare on the DJ booth",
+        "summary": "The front of the DJ table catches less glare, and the metal frame has a more natural worn finish.",
+        "publishedAt": "2026-12-22T23:40:46.179Z"
+      },
+      {
+        "tags": [
+          "Visuals"
+        ],
+        "title": "A cleaner stage front on PC",
+        "summary": "A black curtain now covers the exposed framework behind the front speakers.",
+        "publishedAt": "2026-12-22T23:38:45.278Z"
+      },
+      {
+        "tags": [
+          "Visuals"
+        ],
+        "title": "Privacy at the stage wings",
+        "summary": "Black curtains screen the waiting areas on both sides of the stage while keeping the entrances clear.",
+        "publishedAt": "2026-12-22T23:37:28.179Z"
+      },
+      {
+        "tags": [
+          "Visuals"
+        ],
+        "title": "Even spacing across the front speakers",
+        "summary": "The front row of speakers now lines up evenly across the stage.",
+        "publishedAt": "2026-12-22T23:39:48.267Z"
+      },
+      {
+        "tags": [
+          "Visuals"
+        ],
+        "title": "Longer curtains beside the stage",
+        "summary": "The curtains now wrap around both stage corners toward the stairs, giving performers more cover while they wait.",
+        "publishedAt": "2026-12-22T23:48:57.984Z"
+      }
+    ]
+  },
   "releases": [
     {
       "tags": [
-        "Improvement",
-        "Accessibility"
+        "Accessibility",
+        "Improvement"
       ],
       "title": "Easier access to spawn controls",
       "summary": "Use the entry, language and graphics panels from farther away at spawn. Other controls and seats keep their usual reach.",
@@ -12,8 +148,8 @@
     },
     {
       "tags": [
-        "Improvement",
-        "Accessibility"
+        "Accessibility",
+        "Improvement"
       ],
       "title": "Faster personal menu",
       "summary": "Stand still and hold your menu shortcut for two seconds to open the personal menu.",
@@ -21,9 +157,9 @@
     },
     {
       "tags": [
-        "Improvement",
         "Accessibility",
         "Bug Fix",
+        "Improvement",
         "Visuals"
       ],
       "title": "Green room controls within reach",
@@ -102,8 +238,8 @@
       "tags": [
         "Bug Fix",
         "Improvement",
-        "Visuals",
-        "Audio"
+        "Audio",
+        "Visuals"
       ],
       "title": "Turn down the music without dimming the show",
       "summary": "The lights follow the music at the same level even when you lower your own listening volume.",
