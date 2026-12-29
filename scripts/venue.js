@@ -80,12 +80,12 @@ if (dialog) {
       };
       const rows = selected ? releaseRows(selected) : data[key],
         primary = (ticket) => ticket.tags?.find((tag) => Object.hasOwn(colors, tag)) || "Other";
-      $("#count").textContent = "(" + rows.length + ")";
+      $("#count").textContent = isUpcoming && !rows.length ? "" : "(" + rows.length + ")";
       if (!isUpcoming && data.version) $(".kicker").textContent = "Latest build " + data.version;
       if (selected) {
         const label = rows.length ? "Release " + selected : "Release unavailable";
         $(".kicker").textContent = label;
-        document.title = label + " | TERMINUS 404";
+        document.title = "TERMINUS 404 | CHANGELOG" + (rows.length ? " " + selected : "");
         if (rows.length) $('link[rel="canonical"]').href = location.origin + location.pathname;
       }
       target.replaceChildren();
@@ -93,7 +93,7 @@ if (dialog) {
         add(
           target,
           "p",
-          isUpcoming ? "No current work to show." : selected ? "This release is unavailable." : "No changes have been released yet.",
+          isUpcoming ? "404 TASKS NOT FOUND." : selected ? "This release is unavailable." : "No changes have been released yet.",
         );
       // The tracker ranks each feed once for the site and the VRChat poster.
       let previousType;
