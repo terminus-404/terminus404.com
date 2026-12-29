@@ -81,6 +81,7 @@ if (dialog) {
       const rows = selected ? releaseRows(selected) : data[key],
         primary = (ticket) => ticket.tags?.find((tag) => Object.hasOwn(colors, tag)) || "Other";
       $("#count").textContent = isUpcoming && !rows.length ? "" : "(" + rows.length + ")";
+      if (isUpcoming && !rows.length) $(".kicker").remove();
       if (!isUpcoming && data.version) $(".kicker").textContent = "Latest build " + data.version;
       if (selected) {
         const label = rows.length ? "Release " + selected : "Release unavailable";
